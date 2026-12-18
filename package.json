@@ -1,0 +1,17 @@
+{
+  "name": "pixel-fighter",
+  "version": "1.0.0",
+  "description": "2D Pixel Art Fighting Game wrapped for Android with Capacitor",
+  "main": "www/index.html",
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:copy": "npx cap copy android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
