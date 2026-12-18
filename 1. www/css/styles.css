@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #0d0f1a;
+  color: #f4f6ff;
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+#game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+#hud {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+  font-weight: 700;
+  text-shadow: 0 2px 0 #000;
+}
+
+.hp-bar {
+  width: 38vw;
+  max-width: 320px;
+  height: 16px;
+  background: #23273d;
+  border: 2px solid #fff;
+  overflow: hidden;
+}
+
+.hp-fill {
+  height: 100%;
+  width: 100%;
+  background: #2ee59d;
+  transition: width 0.15s ease;
+}
+
+#controls {
+  position: absolute;
+  bottom: 14px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.pad, .actions {
+  display: flex;
+  gap: 10px;
+}
+
+button.ctrl-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  border: 2px solid #fff;
+  background: rgba(20, 24, 43, 0.8);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+button.ctrl-btn:active {
+  transform: scale(0.94);
+  background: #ff4757;
+}
