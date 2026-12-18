@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Pixel Fighter</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="480" height="270"></canvas>
+
+    <div id="hud">
+      <div class="hp-bar"><div id="p1-hp" class="hp-fill"></div></div>
+      <div id="status">FIGHT!</div>
+      <div class="hp-bar"><div id="p2-hp" class="hp-fill"></div></div>
+    </div>
+
+    <div id="controls">
+      <div class="pad">
+        <button id="btn-left" class="ctrl-btn">◀</button>
+        <button id="btn-right" class="ctrl-btn">▶</button>
+      </div>
+      <div class="actions">
+        <button id="btn-skin" class="ctrl-btn">🎨</button>
+        <button id="btn-jump" class="ctrl-btn">▲</button>
+        <button id="btn-atk" class="ctrl-btn">⚔</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/game.js"></script>
+</body>
+</html>
