@@ -1,0 +1,10 @@
+{
+  "name": "Pixel Fighter",
+  "short_name": "PixelFighter",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d0f1a",
+  "theme_color": "#0d0f1a",
+  "icons": []
+}
